@@ -1,0 +1,548 @@
+ /* ---------- Global Styles ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: #fdfdfd;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ---------- Navbar ---------- */
+header {
+  background: linear-gradient(90deg, #f8a8d4, #b78af2);
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.container.nav-container {
+  max-width: 1100px;
+  width: 90%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Site title */
+h1 {
+  font-weight: 700;
+  font-size: 2rem;
+  margin: 0;
+  letter-spacing: 2px;
+  font-family: 'Segoe UI Black', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  user-select: none;
+}
+
+/* Navigation */
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li a {
+  color: rgba(255, 255, 255, 0.85);
+  text-decoration: none;
+  font-weight: 600;
+  padding-bottom: 4px;
+  border-bottom: 2px solid transparent;
+  transition: color 0.3s ease, border-bottom-color 0.3s ease;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  color: #fff;
+  border-bottom-color: #ff6f61;
+  outline-offset: 4px;
+}
+
+
+/* Hero Section */
+.hero {
+  height: 90vh; /* full screen height */
+  background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0,0,0,0.4)),
+              url('images/skincare-hero.jpg') no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  padding: 0 20px;
+}
+
+.hero-content h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+}
+
+.btn {
+  background: #ff80ab;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background: #e91e63;
+}
+.hero {
+  height: 100vh; /* Full screen */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: url('skincaree.jpg') no-repeat center center;
+  background-size: cover; /* Make it cover full area */
+  position: relative;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: none; /* dark overlay for readability */
+  z-index: 1;
+}
+
+.hero-text {
+  position: relative;
+  z-index: 2; /* put text above overlay */
+  color: #fff; /* make text visible */
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+}
+
+.hero-text .btn1 {
+  background: #ff80ab;
+  padding: 12px 24px;
+  border-radius: 25px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+}
+/* ---------- Mobile Menu (Responsive) ---------- */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    width: 100%;
+    margin-top: 10px;
+    gap: 12px;
+  }
+
+  .navbar ul li {
+    width: 100%;
+  }
+
+  .navbar ul li a {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    text-align: center;
+  }
+}
+
+/* ---------- Section Titles ---------- */
+h1, h2 {
+  color: #333;
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+section {
+  padding: 40px 10%;
+}
+
+/* About Section */
+.about-section {
+  max-width: 900px;
+  margin: 80px auto;
+  padding: 40px 20px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0px 6px 20px rgba(0,0,0,0.08);
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  line-height: 1.8;
+}
+
+/* Headings */
+.about-section h2 {
+  font-size: 2.2rem;
+  color: #e75480; /* soft pink tone */
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.about-section h3 {
+  font-size: 1.5rem;
+  margin-top: 30px;
+  color: #444;
+  font-weight: 600;
+}
+
+/* Paragraphs */
+.about-section p {
+  font-size: 1.1rem;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* Values List */
+.about-values {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.about-values li {
+  margin: 12px 0;
+  font-size: 1.05rem;
+  color: #333;
+  list-style: none;
+  padding-left: 30px;
+  position: relative;
+}
+
+.about-values li::before {
+  content: "✨";
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 1.2rem;
+  color: #e75480;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-section {
+    padding: 30px 15px;
+  }
+  
+  .about-section h2 {
+    font-size: 1.8rem;
+  }
+
+  .about-section h3 {
+    font-size: 1.3rem;
+  }
+
+  .about-section p {
+    font-size: 1rem;
+  }
+}
+
+/* About Section */
+.about-section {
+  max-width: 900px;
+  margin: 80px auto;
+  padding: 50px 30px;
+  background: linear-gradient(135deg, #fce4ec, #f8bbd0, #f3e5f5); /* pastel pink/purple gradient */
+  border-radius: 20px;
+  box-shadow: 0px 6px 20px rgba(0,0,0,0.08);
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  line-height: 1.8;
+}
+
+/* Headings */
+.about-section h2 {
+  font-size: 2.2rem;
+  color: #d81b60; /* deeper pink highlight */
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.about-section h3 {
+  font-size: 1.5rem;
+  margin-top: 30px;
+  color: #6a1b9a; /* purple accent */
+  font-weight: 600;
+}
+
+/* Paragraphs */
+.about-section p {
+  font-size: 1.1rem;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Values List */
+.about-values {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.about-values li {
+  margin: 12px 0;
+  font-size: 1.05rem;
+  color: #333;
+  list-style: none;
+  padding-left: 30px;
+  position: relative;
+  font-weight: 500;
+}
+
+.about-values li::before {
+  content: "✨";
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 1.2rem;
+  color: #d81b60;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .about-section {
+    padding: 30px 20px;
+  }
+  
+  .about-section h2 {
+    font-size: 1.8rem;
+  }
+
+  .about-section h3 {
+    font-size: 1.3rem;
+  }
+
+  .about-section p {
+    font-size: 1rem;
+  }
+}
+/* ---------- About Us Page ---------- */
+.values {
+  margin-top: 20px;
+}
+
+.values li {
+  margin-bottom: 10px;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+/* ---------- Products Page ---------- */
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+}
+
+.product-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  padding: 20px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.product-card img {
+  max-width: 100%;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.product-card h3 {
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+  color: #444;
+}
+
+.product-card p {
+  margin-bottom: 10px;
+  font-weight: bold;
+  color: #b78af2;
+}
+
+button {
+  padding: 10px 20px;
+  background: linear-gradient(45deg, #f89ac2, #b78af2);
+  border: none;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: linear-gradient(45deg, #b78af2, #f89ac2);
+  transform: scale(1.05);
+}
+
+/* ---------- Contact Page ---------- */
+.contact-form {
+  max-width: 600px;
+  margin: auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  font-size: 1rem;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #b78af2;
+}
+
+.contact-form button {
+  width: 100%;
+  font-size: 1rem;
+}
+
+/* ---------- Footer ---------- */
+footer {
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+  background: #f4f4f4;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+/* Testimonials Section */
+.testimonials {
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #fce4ec, #f3e5f5);
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  position: relative;
+}
+
+/* Section Title */
+.testimonials h2 {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #6a1b9a;
+  margin-bottom: 40px;
+}
+
+.testimonials h2::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 4px;
+  background: #e75480;
+  margin: 12px auto 0;
+  border-radius: 5px;
+}
+
+/* Slider */
+.testimonial-slider {
+  max-width: 700px;
+  margin: 0 auto;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Cards */
+.testimonial-card {
+  background: #fff;
+  padding: 30px 25px;
+  border-radius: 16px;
+  box-shadow: 0px 6px 18px rgba(0,0,0,0.08);
+  text-align: left;
+  opacity: 0;
+  transform: translateX(100%);
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  transition: all 0.6s ease;
+}
+
+.testimonial-card.active {
+  opacity: 1;
+  transform: translateX(0);
+  position: relative;
+}
+
+.testimonial-card p {
+  font-size: 1.05rem;
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.testimonial-card .author {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #6a1b9a;
+  text-align: right;
+}
+
+/* Dots Navigation */
+.testimonial-dots {
+  margin-top: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.testimonial-dots span {
+  width: 12px;
+  height: 12px;
+  background: #ccc;
+  border-radius: 50%;
+  display: inline-block;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.testimonial-dots span.active {
+  background: #e75480;
+}
+

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Glow Skin | About Us</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="container nav-container">
+      <h1>Glow Skin</h1>
+      <nav class="nav" id="nav">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+           <li><a href="testimonial.html">Testimonial</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+        &#9776;
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+  <section class="about-section">
+  <h2>About Glow Skin</h2>
+  <p>At Glow Skin, we believe that real beauty begins with nature. Our passion is creating gentle, effective, and eco-friendly skincare products that enhance your natural glow while caring for the planet.</p>
+
+  <h3>Our Mission</h3>
+  <p>We aim to transform skincare into a healthier, more sustainable routine by combining pure natural ingredients with advanced skincare innovation. Our commitment is to promote self-care practices that are safe, inclusive, and kind to the environment.</p>
+
+  <h3>Our Values</h3>
+  <ul class="about-values">
+    <li><b>Natural Ingredients</b> – Carefully chosen botanicals for purity and proven effectiveness.</li>
+    <li><b>Cruelty-Free</b> – Never tested on animals, always created with compassion.</li>
+    <li><b>Eco-Friendly</b> – Sustainable packaging and responsible ingredient sourcing.</li>
+    <li><b>Inclusive</b> – Skincare made for everyone, across all skin types and tones.</li>
+  </ul>
+</section>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 Glow Skin. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const hamburger = document.getElementById("hamburger");
+    const nav = document.getElementById("nav");
+
+    hamburger.addEventListener("click", () => {
+      nav.classList.toggle("open");
+    });
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
